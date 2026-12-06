@@ -6,6 +6,9 @@ summary, key insights and an interactive chart.
 
 **Stack:** LangGraph · Pydantic v2 · SQLite · Pandas · Plotly · Streamlit · Groq (gpt-oss-120b)
 
+🚀 **Live Interactive Demo:** https://sql-analyst-agentt.streamlit.app/
+
+
 ## ✨ Features
 
 - **Bring any data:** upload CSV, Excel (multi-sheet) or SQLite files, or load a one-click sample e-commerce dataset
@@ -68,3 +71,9 @@ Run the tests (no API key needed — they use a scripted fake LLM): `pytest -q`
 
 Queries run against an in-memory copy of your data, never your original database. Keep API keys in `.env`
 or the sidebar; never commit them.
+
+## 👨‍💻 Author
+**Muhammad Touseef** — *Agentic AI & Automation Engineer*  
+🔗 [LinkedIn](https://www.linkedin.com/in/muhammad-touseeeef-ai/)
+🌐 [Portfolio](https://portfolio-ys1.pages.dev/)
+📧 mtouseefijazz@gmail.com
